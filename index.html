@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roode - RuPL Editor</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <div class="sidebar">
+        <div class="sidebar-header">EXPLORER: ROODE</div>
+        
+        <div class="file-actions">
+            <button class="btn btn-primary" onclick="openFolder()">📂 Открыть папку</button>
+        </div>
+        <div class="file-actions">
+            <button class="btn" onclick="createNewFile('PRSH')">+ PRSH</button>
+            <button class="btn" onclick="createNewFile('PRSHX')">+ PRSHX</button>
+            <button class="btn" onclick="createNewFile('txt')">+ TXT</button>
+        </div>
+
+        <div class="file-list" id="fileList">
+            <div style="padding: 20px; color: #666; font-size: 12px; text-align: center;">
+                Папка не выбрана
+            </div>
+        </div>
+    </div>
+
+    <div class="editor-area">
+        <div class="tabs" id="tabsBar">
+            <div class="tab" id="currentTabName">Добро пожаловать</div>
+        </div>
+        
+        <textarea id="codeEditor" spellcheck="false" placeholder="Выберите файл или создайте новый для начала работы..."></textarea>
+        
+        <div class="status-bar">
+            <div id="statusMsg">Ready</div>
+            <div>RuPL v1.0 | Sigma Edition</div>
+        </div>
+    </div>
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
